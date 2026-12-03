@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+opencv-python-headless
+numpy
+pydantic
+# only needed for training / using the trained model:
+torch
+torchvision
+segmentation-models-pytorch
